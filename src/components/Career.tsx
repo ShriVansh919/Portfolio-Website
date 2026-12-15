@@ -5,8 +5,8 @@ const Career = () => {
     <div className="career-section section-container">
       <div className="career-container">
         <h2>
-          My career <span>&</span>
-          <br /> experience
+          My journey <span>&</span>
+          <br /> education
         </h2>
         <div className="career-info">
           <div className="career-timeline">
@@ -15,43 +15,44 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.Tech, Computer Science & Engineering</h4>
+                <h5>GLA University, Mathura</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Started my B.Tech in CSE, building a strong foundation in
+              programming, data structures, and core computer science while
+              exploring web and mobile development.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Full-Stack Projects & Learning</h4>
+                <h5>Self-driven</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Shipped real projects across the stack — a weather dashboard, a
+              URL shortener with analytics, and an offline-first Flutter
+              marketplace — and kept leveling up with React, TypeScript, and
+              Node.js.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Building & Seeking Internship</h4>
+                <h5>Open to 2026–27 opportunities</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Building larger full-stack apps like TripIntel and going deeper on
+              PostgreSQL, Next.js, and Redis, while looking for a software
+              engineering internship where I can contribute and grow.
             </p>
           </div>
         </div>
