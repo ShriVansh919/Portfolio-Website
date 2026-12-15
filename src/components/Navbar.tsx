@@ -13,15 +13,15 @@ const Navbar = () => {
     smoother = ScrollSmoother.create({
       wrapper: "#smooth-wrapper",
       content: "#smooth-content",
-      smooth: 1.7,
-      speed: 1.7,
+      smooth: 1.4,
       effects: true,
+      smoothTouch: 0.1,
+      normalizeScroll: true,
       autoResize: true,
       ignoreMobileResize: true,
     });
 
     smoother.scrollTop(0);
-    smoother.paused(true);
 
     let links = document.querySelectorAll(".header ul a");
     links.forEach((elem) => {
