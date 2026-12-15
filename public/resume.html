@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Vansh — Résumé</title>
+  <meta name="description" content="Résumé of Shri Vansh — third-year B.Tech CSE student and full-stack developer (React, TypeScript, Node.js, Flutter)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://shrivansh-portfolio.netlify.app/resume.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <style>
+    :root {
+      --ink: #101223;
+      --ink-2: #3a3f5c;
+      --ink-3: #6b7190;
+      --line: #e2e4ee;
+      --accent: #5b46f0;
+      --accent-2: #0a9d9d;
+      --paper: #ffffff;
+      --page: #eceef6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--page);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 34px 16px 70px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .toolbar {
+      max-width: 850px; margin: 0 auto 18px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+    }
+    .toolbar a, .toolbar button {
+      font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+      padding: 9px 16px; border-radius: 10px; border: 1px solid var(--line);
+      background: #fff; color: var(--ink-2);
+      transition: border-color .2s, color .2s, transform .2s;
+    }
+    .toolbar button { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .toolbar a:hover, .toolbar button:hover { transform: translateY(-1px); border-color: var(--accent); }
+    .toolbar button:hover { color: #fff; }
+
+    .page {
+      max-width: 850px; margin: 0 auto; background: var(--paper);
+      padding: 46px 52px; border-radius: 6px;
+      box-shadow: 0 24px 60px -30px rgba(30, 30, 80, 0.45);
+    }
+
+    header.hd { border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 22px; }
+    .hd h1 { font-size: 1.9rem; letter-spacing: -0.02em; line-height: 1.1; }
+    .hd .role { color: var(--accent); font-weight: 600; font-size: 0.98rem; margin: 4px 0 10px; }
+    .hd .contact { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: var(--ink-2); display: flex; gap: 6px 14px; flex-wrap: wrap; }
+    .hd .contact a { color: var(--ink-2); }
+    .hd .contact a:hover { color: var(--accent); }
+
+    section { margin-bottom: 22px; }
+    h2 {
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em;
+      color: var(--accent); margin-bottom: 10px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    h2::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+
+    p.summary { color: var(--ink-2); font-size: 0.92rem; }
+
+    .skills { display: grid; gap: 8px; }
+    .skill-row { display: grid; grid-template-columns: 150px 1fr; gap: 12px; font-size: 0.86rem; }
+    .skill-row dt { font-weight: 600; color: var(--ink); }
+    .skill-row dd { color: var(--ink-2); }
+
+    .item { margin-bottom: 15px; }
+    .item:last-child { margin-bottom: 0; }
+    .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .item-head h3 { font-size: 0.98rem; }
+    .item-head .when { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--ink-3); white-space: nowrap; }
+    .item .stack { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--accent-2); margin: 2px 0 6px; }
+    .item ul { margin: 4px 0 0; padding-left: 18px; }
+    .item li { font-size: 0.87rem; color: var(--ink-2); margin-bottom: 3px; }
+    .item li strong { color: var(--ink); font-weight: 600; }
+    .item .repo { font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; }
+
+    .edu-row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 0.88rem; }
+    .edu-row strong { font-weight: 600; }
+    .edu-row span { color: var(--ink-3); font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; }
+
+    .foot { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.76rem; color: var(--ink-3); text-align: center; }
+    .foot span { font-family: 'JetBrains Mono', monospace; }
+
+    @media (max-width: 620px) {
+      .page { padding: 30px 22px; }
+      .skill-row { grid-template-columns: 1fr; gap: 2px; }
+      .hd h1 { font-size: 1.55rem; }
+    }
+    @media print {
+      @page { margin: 14mm; }
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; border-radius: 0; max-width: none; padding: 0; }
+      a { color: var(--ink); }
+      .item { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">&larr; Back to portfolio</a>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="page">
+    <header class="hd">
+      <h1>Shri Vansh</h1>
+      <p class="role">Full-Stack Developer · React · TypeScript · Node.js · Flutter</p>
+      <p class="contact">
+        <span>Kanpur, Uttar Pradesh, India</span>
+        <span>&middot;</span>
+        <a href="mailto:shri.vansh_cs24@gla.ac.in">shri.vansh_cs24@gla.ac.in</a>
+        <span>&middot;</span>
+        <a href="https://github.com/ShriVansh919" target="_blank" rel="noopener">github.com/ShriVansh919</a>
+        <span>&middot;</span>
+        <a href="https://shrivansh-portfolio.netlify.app/" target="_blank" rel="noopener">shrivansh-portfolio.netlify.app</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        Third-year B.Tech Computer Science student at GLA University, Mathura (2024–2028),
+        seeking a 2026–27 software engineering internship. Full-stack developer who ships
+        working software — a Flutter mobile app, full-stack React/Express web apps and a
+        tested frontend — across 4 public GitHub repositories. Comfortable with JavaScript,
+        TypeScript, React, Node/Express and Flutter; currently going deeper on PostgreSQL,
+        Next.js and Redis.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div class="skill-row">
+          <dt>Comfortable with</dt>
+          <dd>JavaScript, TypeScript, React, HTML5 &amp; CSS3, Node.js, Express, REST APIs, Flutter &amp; Dart, Git &amp; GitHub, Linux</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Used in projects</dt>
+          <dd>Vite, Tailwind CSS, Bootstrap, Firebase, SQLite, Leaflet, Fuse.js, TanStack Query, Radix UI, JWT auth, Playwright, Vitest, Open-Meteo API, Gemini API</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Currently learning</dt>
+          <dd>PostgreSQL, Prisma, Next.js, Redis, BullMQ, WebSockets, Docker, GitHub Actions, Java &amp; DSA, Python</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>TripIntel — Full-Stack Trip Planner</h3>
+          <span class="when">2026</span>
+        </div>
+        <p class="stack">React 19 · TypeScript · Express 5 · SQLite (better-sqlite3) · Leaflet · Fuse.js</p>
+        <ul>
+          <li>Building a travel planner over an Express REST API with a SQLite data layer, Leaflet map with route polylines, and flight/hotel/transport search.</li>
+          <li>Implemented fuzzy city search with airport aliases (e.g. "BOM" resolves to Mumbai) using Fuse.js.</li>
+          <li>End-to-end flow runs locally with a single <code>npm run dev</code>; API documented in the README.</li>
+        </ul>
+        <a class="repo" href="https://shrivansh-tripintel.netlify.app" target="_blank" rel="noopener">shrivansh-tripintel.netlify.app</a>
+        <span class="repo"> · </span>
+        <a class="repo" href="https://github.com/ShriVansh919/TRIP" target="_blank" rel="noopener">github.com/ShriVansh919/TRIP</a>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>Kisan Bazaar — Offline-First Farmer Marketplace</h3>
+          <span class="when">2025</span>
+        </div>
+        <p class="stack">Flutter · Dart · Provider · SharedPreferences · Material 3</p>
+        <ul>
+          <li>Built an offline-first mobile marketplace with a 26-product catalogue (5 categories) bundled as local JSON, cart with live totals and order history.</li>
+          <li>Added form-validated auth with session persistence; <code>flutter analyze</code> clean and widget + unit tests passing.</li>
+          <li>Packaged as an installable Android APK (build steps in the repo).</li>
+        </ul>
+        <a class="repo" href="https://shrivansh-kisan-bazaar.netlify.app" target="_blank" rel="noopener">shrivansh-kisan-bazaar.netlify.app</a>
+        <span class="repo"> · </span>
+        <a class="repo" href="https://github.com/ShriVansh919/Farmer-Marketplace" target="_blank" rel="noopener">github.com/ShriVansh919/Farmer-Marketplace</a>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>SkyCast — Weather Dashboard</h3>
+          <span class="when">2025</span>
+        </div>
+        <p class="stack">React 18 · TypeScript · Tailwind CSS · TanStack Query · Radix UI · Playwright</p>
+        <ul>
+          <li>Built a weather dashboard with cached API calls (TanStack Query), real-time, hourly and 7-day forecasts from Open-Meteo, and accessible Radix UI components.</li>
+          <li>Responsive glassmorphism UI across mobile and desktop, with a Playwright + Vitest test suite in the repo.</li>
+        </ul>
+        <a class="repo" href="https://shrivansh-skycast.netlify.app" target="_blank" rel="noopener">shrivansh-skycast.netlify.app</a>
+        <span class="repo"> · </span>
+        <a class="repo" href="https://github.com/ShriVansh919/Weather" target="_blank" rel="noopener">github.com/ShriVansh919/Weather</a>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>AeroLink — URL Shortener with Analytics</h3>
+          <span class="when">2025</span>
+        </div>
+        <p class="stack">Node.js · Express · REST API · Vanilla JS</p>
+        <ul>
+          <li>Built a self-hosted URL shortener with custom aliases and a click-tracking dashboard (user-agent, referrer, timestamp).</li>
+          <li>Persistence via atomic JSON-file swap with an in-memory cache, so it runs with zero external database.</li>
+        </ul>
+        <a class="repo" href="https://github.com/ShriVansh919/url-shortener" target="_blank" rel="noopener">github.com/ShriVansh919/url-shortener</a>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>EPUB → Audiobook Converter</h3>
+          <span class="when">2025 – present</span>
+        </div>
+        <p class="stack">Python · DeepSeek R1 · Qwen3-TTS</p>
+        <ul>
+          <li>Building a two-model pipeline (emotion analysis + text-to-speech) that converts EPUB books to audio, tuned to run across two low-VRAM GPUs. (Local project, not yet published.)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu-row">
+        <div><strong>B.Tech, Computer Science &amp; Engineering</strong><br />GLA University, Mathura · 3rd year</div>
+        <span>2024–2028 (expected)</span>
+      </div>
+    </section>
+
+    <p class="foot">TripIntel, Kisan Bazaar and SkyCast are deployed live — and every project links to its real, verifiable repository at <span>github.com/ShriVansh919</span></p>
+  </main>
+</body>
+</html>
